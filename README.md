@@ -151,3 +151,9 @@ Este projeto possui finalidade exclusivamente acadêmica e não foi validado par
 - Disciplina: Processamento de Imagens
 - Projeto final
 - Ano: 2026
+
+## Integrantes da Equipe
+
+- Marcos Gustavo Lara — [GitHub](https://github.com/GustavoLaraa)
+- José Victor Garcia — [GitHub](https://github.com/JvictorGarcia)
+- Lucas Nishimura — [GitHub](https://github.com/nishimura-lucas)
